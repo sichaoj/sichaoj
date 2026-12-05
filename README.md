@@ -10,5 +10,4 @@ What I do best:
 
 ## Find me
 
-[My Blog](https://sichaoj.github.io/blog.html)
-[LinkedIn](https://www.linkedin.com/in/sichaojiang/)
+[My Blog](https://sichaoj.github.io/blog.html) | [LinkedIn](https://www.linkedin.com/in/sichaojiang/)
